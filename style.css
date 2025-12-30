@@ -1,0 +1,128 @@
+@font-face {
+    font-family: "Netflix Sans";
+    src: url('netflix-sans-core-variable-full.woff2') format(woff2);
+    font-weight: normal;
+    font-style: normal;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif
+
+}
+
+body {
+    background-color: #000;
+    color: white;
+}
+
+.background-overlay {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.4) 60%, rgba(0, 0, 0, 0.8) 100%), url('https://assets.nflxext.com/ffe/siteui/vlv3/9ddb442a-aca7-4d85-9cd1-dbed62f18f26/web/BR-pt-20251222-TRIFECTA-perspective_d0ce9401-9884-4874-a31d-07a7cb0f026b_large.jpg'); 
+    
+    background-size: cover;           /* Faz a imagem cobrir a tela inteira */
+    background-position: center;      /* Centraliza a imagem */
+    background-attachment: fixed;     /* Mantém o fundo parado ao rolar (opcional) */
+    height: 100vh;                    /* Garante que ocupe 100% da altura da tela */
+    width: 100%;
+}
+
+/* header */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20%;
+
+}
+
+.logo{
+    width: 150px;
+}
+
+.btn-signin{
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+}
+
+.hero-content p{
+    font-size: 1rem;
+    margin-bottom: 1.5rem
+    ;
+}
+
+
+.hero-container {
+    display: flex;
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center;     /* Centraliza verticalmente */
+    height: 70vh;            /* Define a altura da área central */
+    text-align: center;
+}
+
+.cta-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.cta-form input{
+    width: 400px;
+    padding: 15px;
+    background:  rgba(0, 0, 0, 0.5);
+
+}
+
+.cta-form button {
+
+    background-color: #e50914;
+    color: white;
+    font-size: 1.5rem;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight:bold;
+}
+
+.language-picker {
+    position: relative;
+    display: inline-block;
+}
+
+.language-picker select {
+    background-color: rgba(0, 0, 0, 0.7); /* Fundo preto transparente */
+    color: white;
+    border: 1px solid #8c8c8c;
+    padding: 5px 25px 5px 35px; /* Espaço para os ícones */
+    border-radius: 4px;
+    appearance: none; /* Remove a seta padrão do Windows/Chrome */
+    -webkit-appearance: none;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+/* Criando a seta da direita com CSS */
+.language-picker::after {
+    content: '▼';
+    font-size: 10px;
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
